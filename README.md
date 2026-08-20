@@ -1,4 +1,4 @@
-# Hi, I'm Isihaka Kyomuhendo 👋
+# Hi, I'm Isihaka Kyomuhendo 
 
 ### Software Developer • Backend Engineer • Mobile App Developer
 
