@@ -37,7 +37,7 @@ I'm particularly interested in opportunities involving **backend engineering, AP
 
 ## GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kyomuhendo-Isihaka&show_icons=true&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kyomuhendo-Isihaka&show_icons=true&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kyomuhendo-Isihaka&layout=compact&hide_border=true)
 
