@@ -40,11 +40,22 @@ jobs:
           Path('assets').mkdir(exist_ok=True)
           Path('assets/activity.svg').write_text(''.join(svg))
           PY
+      - name: Generate ranked statistics card
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: username=Kyomuhendo-Isihaka&show_icons=true&hide_rank=false&theme=transparent&hide_border=true
+          path: assets/ranked-stats.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+      - name: Validate ranked card
+        run: |
+          test -s assets/ranked-stats.svg
+          if grep -qi 'something went wrong\|could not fetch' assets/ranked-stats.svg; then exit 1; fi
       - name: Publish card
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/activity.svg
+          git add assets/activity.svg assets/ranked-stats.svg
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh profile activity card'
             git push
