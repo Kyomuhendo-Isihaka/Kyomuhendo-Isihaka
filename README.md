@@ -6,7 +6,7 @@ I build practical, production-focused software for businesses and organizations 
 
 My core stack is **Laravel, Django, Python, PHP, Flutter, MySQL/PostgreSQL and Firebase**, with hands-on experience taking products from idea and architecture through development, deployment and maintenance.
 
-## 🚀 What I Build
+## What I Build
 
 - **Backend systems & REST APIs** — Laravel, Django, Python, PHP
 - **Mobile applications** — Flutter & Dart
@@ -15,7 +15,7 @@ My core stack is **Laravel, Django, Python, PHP, Flutter, MySQL/PostgreSQL and F
 - **Cloud & deployment** — Linux, cPanel, AWS, Firebase, Git/GitHub
 - **Computer vision & AI experiments** — OCR, OpenCV and intelligent automation
 
-## 🛠️ Core Technologies
+## Core Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -29,25 +29,25 @@ My core stack is **Laravel, Django, Python, PHP, Flutter, MySQL/PostgreSQL and F
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 💼 Current Focus
+## Current Focus
 
 I'm focused on building scalable digital products and backend infrastructure while working with organizations on real-world software deployments. I enjoy solving problems where software directly improves operations, access to services, payments or information.
 
 I'm particularly interested in opportunities involving **backend engineering, API development, mobile systems, cloud infrastructure and applied AI**.
 
-## 📊 GitHub
+## GitHub
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kyomuhendo-Isihaka&show_icons=true&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kyomuhendo-Isihaka&layout=compact&hide_border=true)
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm open to **remote software engineering opportunities, freelance projects, technical collaborations and product development partnerships**.
 
-📍 Uganda  
-💻 Backend • Web • Mobile • APIs • Cloud  
-📧 kyomuhendoisihaka1@gmail.com
+ Uganda  
+ Backend • Web • Mobile • APIs • Cloud  
+kyomuhendoisihaka1@gmail.com
 
 ---
 
