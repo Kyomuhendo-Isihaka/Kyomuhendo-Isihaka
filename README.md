@@ -72,7 +72,7 @@ These projects span different stages of development, deployment and experimentat
 
 ## GitHub activity
 
-![GitHub activity](./assets/activity.svg)
+![GitHub Stats](./assets/ranked-stats.svg)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kyomuhendo-Isihaka&layout=compact&hide_border=true)
 
